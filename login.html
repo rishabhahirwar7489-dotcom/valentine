@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-family:sans-serif;
+      background:#0b0b0b;
+      color:white;
+      overflow:hidden;
+    }
+    .container{
+      width:350px;
+      padding:40px;
+      text-align:center;
+      position:relative;
+      border-radius:20px;
+      background:rgba(255,255,255,0.05);
+      z-index:2;
+    }
+    h1{margin-bottom:30px;}
+    input{
+      width:100%;
+      padding:12px 16px;
+      margin:10px 0;
+      border:none;
+      border-radius:25px;
+      outline:none;
+    }
+    button{
+      width:100%;
+      padding:12px;
+      margin-top:15px;
+      border:none;
+      border-radius:25px;
+      font-size:16px;
+      font-weight:bold;
+      color:white;
+      background:linear-gradient(90deg,#ff5f7e,#ffd46b,#45caff,#00ff9d);
+      background-size:300% 300%;
+      animation:gradientMove 6s infinite alternate;
+      cursor:pointer;
+    }
+    a{color:#ffd46b;text-decoration:none;font-size:14px;}
+    .circle{
+      position:absolute;
+      width:600px;
+      height:600px;
+      border-radius:50%;
+      background:conic-gradient(#ff5f7e,#ffd46b,#45caff,#00ff9d,#ff5f7e);
+      animation:spin 12s linear infinite;
+      z-index:1;
+    }
+    @keyframes spin{
+      0%{transform:rotate(0deg);}
+      100%{transform:rotate(360deg);}
+    }
+    @keyframes gradientMove{
+      0%{background-position:0% 50%;}
+      100%{background-position:100% 50%;}
+    }
+  </style>
+</head>
+<body>
+  <div class="circle"></div>
+  <div class="container">
+    <h1>Login</h1>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign in</button>
+    </form>
+    <p><a href="register.html">New user? Signup</a></p>
+    <p><a href="index.html">Back to Home</a></p>
+  </div>
+</body>
+</html>
